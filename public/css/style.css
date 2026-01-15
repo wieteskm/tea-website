@@ -1,0 +1,315 @@
+body {
+    background-color:rgb(209, 224, 192); /* #99f445; */
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+.index_bg_image{
+  position: relative;
+  background-color: #f8f9fa; /* Twój obecny kolor tła */
+  min-height: 100vh;
+  overflow-x: hidden;
+}
+
+/* Warstwa ze zdjęciem */
+.index_bg_image::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+
+  background-image: url("../img/Tea_leaves_from_planatation.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+
+  opacity: 0.40; /* 10% */
+  filter: blur(2px);
+  z-index: -1;
+}
+
+
+.login_bg_image{
+  position: relative;
+  background-color: #f8f9fa; /* Twój obecny kolor tła */
+  min-height: 100vh;
+  overflow-x: hidden;
+}
+
+.login_bg_image::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+
+  background-image: url("../img/TeaLeave.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+
+  opacity: 0.40; /* 10% */
+  filter: blur(2px);
+  z-index: -1;
+}
+
+
+.product-overlay {
+  background-color: #308033; 
+  color: #fff;
+}
+
+.product-overlay .card-title {
+  color: #f8f9fa;
+}
+
+.card-footer.product-overlay {
+  border-top: 4px solid #333;
+}
+
+.card-title{
+  color:#054807;
+}
+.card-text{
+  color: #1b691e;
+}
+.card-img {
+  width: 200px;       /* stała szerokość */
+  height: 150px;      /* stała wysokość */   /* ukrywa nadmiar obrazu */
+}
+
+/* samo zdjęcie */
+.card-img img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;  /* przycina bez deformacji */
+}
+
+.article-card {
+  cursor: pointer;
+  border: 5px solid #1b691e;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.article-card:hover {
+  transform: translateY(-4px);
+  border: #80c510 5px solid;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+.shop-price{
+  color: #285200;
+}
+
+#article_Carousel {
+  border: #285200 6px solid;
+  max-width: 800px;
+  margin: 0 auto; /* wyśrodkowanie */
+}
+/* Rozmiar karuzeli */
+#index_Carousel {
+  border: #285200 6px solid;
+  max-width: 800px;
+  margin: 0 auto; /* wyśrodkowanie */
+}
+
+#shop_Carousel {
+  border: #285200 6px solid;
+  max-width: 550px;
+  margin: 0 auto; /* wyśrodkowanie */
+}
+
+.footer {
+  background-color: white;
+  color: #054807;
+  border-top: 4px solid #054807;
+  margin-top: auto; 
+  font-size: 17px;
+}
+/* Każdy slajd */
+.carousel-item {
+  height: 400px;
+}
+
+/* Obrazy */
+.carousel-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.profile-data{
+  background: rgba(136, 231, 68, 0.5);
+  color: #1b691e;
+}
+
+.checkout-header{
+  color: #285200;
+}
+
+.profile-header{
+  color: #285200;
+}
+
+.carousel-caption {
+  background: rgba(0, 0, 0, 0.5); /* półprzezroczyste tło dla lepszej czytelności */
+  padding: 10px;
+  border-radius: 5px;
+}
+.login-window {
+    background-color: white; /* Białe tło z przezroczystością */
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    opacity: 0.8;
+}
+
+.slider-frame {
+    width: 500px;
+    height: 350px; 
+    margin: 20px auto;
+    border: 4px solid #333;
+    border-radius: 12px;
+    padding: 5px;
+    background: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+}
+
+.login-btn{
+  background-color: #1b691e;
+  border-color: #1b691e;
+}
+
+.login-btn:hover {
+  background-color: #054807;
+  border-color: #054807;
+}
+
+.login-btn:active{
+  background-color: #1b691e !important;
+  border-color: #1b691e !important;
+}
+
+.modal-btn{
+  background-color: #1b691e;
+  border-color: #1b691e;
+}
+
+.modal-btn:hover {
+  background-color: #054807;
+  border-color: #054807;
+}
+
+.modal-btn:active{
+  background-color: #1b691e !important;
+  border-color: #1b691e !important;
+}
+
+
+.login-text{
+  color: #054807;
+}
+
+.login-input{
+  color: #054807;
+}
+
+
+
+.login-input:focus {
+  color: #054807;  /* kolor tekstu w trakcie wpisywania */
+  background-color: #f8f9fa; /* opcjonalnie jasne tło, żeby było spójnie */
+  box-shadow: 0 0 5px #308033;
+  border-color: #285200; /* opcjonalnie obramowanie w zielonym kolorze */
+}
+
+.shop-input{
+  color: #054807;
+}
+
+
+.cart-input:focus {
+  background-color: #f8f9fa; /* opcjonalnie jasne tło, żeby było spójnie */
+  box-shadow: 0 0 5px #308033;
+  border-color: #285200; /* opcjonalnie obramowanie w zielonym kolorze */
+}
+
+.shop-input:focus {
+  color: #054807;  /* kolor tekstu w trakcie wpisywania */
+  background-color: #f8f9fa; /* opcjonalnie jasne tło, żeby było spójnie */
+  box-shadow: 0 0 5px #308033;
+  border-color: #285200; /* opcjonalnie obramowanie w zielonym kolorze */
+}
+
+.checkout-input:focus{
+  background-color: #f8f9fa; /* opcjonalnie jasne tło, żeby było spójnie */
+  box-shadow: 0 0 5px #308033;
+  border-color: #285200; /* opcjonalnie obramowanie w zielonym kolorze */
+}
+
+.form-shop{
+  color: #214d00;
+  font-size: 18px;
+}
+.register-link a{
+  color: #054807;
+}
+.my-navbar {
+  background-color: #285200; 
+}
+
+
+.text-primary-header{
+    text-align: center;
+    font-family: Luminari;
+    font-size: 80px;
+    margin-top: 30px;
+    color: #285200
+}
+
+.text-normal-header{
+    text-align: center; 
+    font-family: Luminari;
+    font-size: 50px;
+    margin-top: 50px;
+    color: #1b691e;
+}
+
+.lead{
+    text-align: center;
+  /*font-family: Luminari;*/
+    font-size: 20px;
+    margin-top: 10px;
+    
+    color: #1b691e;
+}
+.img-shop{
+    width: 300px;
+    height: 250px;
+    object-fit: cover;
+}
+.shop_good{
+    margin-bottom: 30px;
+}
+
+.bottom_text {
+    text-align: center;
+    font-size: 20px;
+    margin-top: 10px;
+    color: #285200;
+}
+
+header{
+    background-color: #308033;
+    color: white;
+    padding: 10px 0;
+    text-align: center;
+    font-size: 30px;
+    font-family: Luminari;
+}
+
+
+@font-face {
+  font-family: Luminari; 
+  src: url("../fonts/HanyiSentyTang.ttf"); 
+}
