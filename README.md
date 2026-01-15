@@ -117,13 +117,14 @@ The database consists of **7 tables**, grouped into three main categories:
 ### Shop Goods
 
 * Product information, price (decimal), quantity, images, and description
-
+  <img width="1918" height="911" alt="Usucha" src="https://github.com/user-attachments/assets/2615613b-7415-4e43-8ee1-f8940ff14508" />
 ### Orders
 
 * Orders linked to users via `user_id`
 * Order items linked to orders via `order_id`
 * Allows tracking of purchased products and quantities
 
+  <img width="1918" height="908" alt="profile" src="https://github.com/user-attachments/assets/1a90a091-6970-46f2-b34c-2deb6b5aa0a8" />
 ---
 
 ## 🚀 Deployment (Docker)
@@ -160,22 +161,18 @@ These values are defined in the Docker configuration.
   * Password length 8–20 with allowed characters
     
 * Login / logout
-<img width="1918" height="908" alt="login" src="https://github.com/user-attachments/assets/cdd0a59b-904b-4326-942e-816946793a48" />
 * Add products to cart
-  <img width="1918" height="911" alt="Usucha" src="https://github.com/user-attachments/assets/2615613b-7415-4e43-8ee1-f8940ff14508" />
-
-  <img width="1918" height="908" alt="profile" src="https://github.com/user-attachments/assets/1a90a091-6970-46f2-b34c-2deb6b5aa0a8" />
 
 * Modify cart quantities (within stock limits)
 * Checkout and place orders
 * View orders in the database
 * Delete account via profile page
 
+    <img width="1918" height="908" alt="login" src="https://github.com/user-attachments/assets/cdd0a59b-904b-4326-942e-816946793a48" />
 ---
 
 ## 🧪 Notes
 
 * The website requires users to be logged in to add items to the cart.
 * Non-logged users are redirected to the login page.
-* All orders and order items are stored persistently in the database.
-
+* All orders and order items are stored persistently in the database. 
